@@ -1,0 +1,4 @@
+# Never serve config or data files from this folder directly.
+<FilesMatch "^(config(\.example)?\.php|.*\.json|.*\.jsonl)$">
+  Require all denied
+</FilesMatch>
